@@ -1,0 +1,31 @@
+# Keil MDK-ARM build outputs
+MDK-ARM/R2_Stair_v2/*.o
+MDK-ARM/R2_Stair_v2/*.crf
+MDK-ARM/R2_Stair_v2/*.d
+MDK-ARM/R2_Stair_v2/*.dep
+MDK-ARM/R2_Stair_v2/*.axf
+MDK-ARM/R2_Stair_v2/*.hex
+MDK-ARM/R2_Stair_v2/*.htm
+MDK-ARM/R2_Stair_v2/*.lnp
+MDK-ARM/R2_Stair_v2/*.map
+MDK-ARM/R2_Stair_v2/*.bin
+MDK-ARM/R2_Stair_v2/*.build_log.htm
+MDK-ARM/R2_Stair_v2/*.iex
+
+# EIDE / alternative build outputs
+MDK-ARM/build/
+
+# Keil listings
+MDK-ARM/*.lst
+
+# J-Link logs
+MDK-ARM/JLinkLog.txt
+
+# IDE
+.vs/
+*.uvguix.*
+*.scvd
+
+# OS
+.DS_Store
+Thumbs.db

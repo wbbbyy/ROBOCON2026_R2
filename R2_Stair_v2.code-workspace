@@ -1,0 +1,66 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        // === C/C++ Extension — use compile_commands.json ===
+        "C_Cpp.default.compileCommands": "${workspaceFolder}/MDK-ARM/build/R2_Stair_v2/compile_commands.json",
+        "C_Cpp.default.includePath": [
+            "${workspaceFolder}/Core/Inc",
+            "${workspaceFolder}/Drivers/STM32F4xx_HAL_Driver/Inc",
+            "${workspaceFolder}/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy",
+            "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/include",
+            "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS",
+            "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F",
+            "${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32F4xx/Include",
+            "${workspaceFolder}/Drivers/CMSIS/Include",
+            "${workspaceFolder}/BSP/Inc",
+            "${workspaceFolder}/MDK-ARM/.cmsis/include",
+            "${workspaceFolder}/MDK-ARM/RTE/_R2_Stair_v2"
+        ],
+        "C_Cpp.default.defines": [
+            "USE_HAL_DRIVER",
+            "STM32F407xx",
+            "__CC_ARM"
+        ],
+        "C_Cpp.default.cStandard": "c99",
+        "C_Cpp.default.intelliSenseMode": "gcc-arm",
+        "C_Cpp.default.compilerPath": "C:/Keil_ARM/ARM/ARMCC/bin/armcc.exe",
+        "C_Cpp.default.browse.limitSymbolsToIncludedHeaders": false,
+
+        // === Editor ===
+        "editor.formatOnSave": true,
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true,
+
+        // === Files ===
+        "files.associations": {
+            "*.h": "c",
+            "*.c": "c",
+            "*.s": "arm",
+            "*.sct": "linkerscript"
+        },
+        "files.exclude": {
+            "MDK-ARM/R2_Stair_v2/*.o": true,
+            "MDK-ARM/R2_Stair_v2/*.crf": true,
+            "MDK-ARM/R2_Stair_v2/*.d": true,
+            "MDK-ARM/R2_Stair_v2/*.dep": true
+        },
+        "files.watcherExclude": {
+            "MDK-ARM/R2_Stair_v2/**": true,
+            "MDK-ARM/build/**": true
+        }
+    },
+    "extensions": {
+        "recommendations": [
+            "llvm-vs-code-extensions.vscode-clangd",
+            "ms-vscode.cpptools",
+            "marus25.cortex-debug",
+            "cl.eide",
+            "dan-c-underwood.arm",
+            "zixuanwang.linkerscript"
+        ]
+    }
+}

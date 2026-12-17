@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sed -i '67s/    grid_capture_count = 0;/    \\\\/\\\\/ grid_capture_count kept from button setup/' Tasks/Grid_Task.c)",
+      "Bash(sed -i '71s/    grid_capture_count = 0;/    \\\\/\\\\/ grid_capture_count kept from button setup/' Tasks/Grid_Task.c)",
+      "Bash(sed -i '67d' Tasks/Grid_Task.c)",
+      "Bash(sed -i '70d' Tasks/Grid_Task.c)",
+      "Bash(sed -i '62s/从 Flash 加载的参数初始化 grid_capture_count/使用按键设置的参数初始化 grid_capture_count/' Tasks/Grid_Task.c)",
+      "Bash(sed -i '63s/在 osKernelStart\\(\\) 之前调用/在按键设置完成后、osKernelStart\\(\\) 之前调用/' Tasks/Grid_Task.c)",
+      "Bash(python3)",
+      "Bash(cd \"d:/TEST_Project/R2_v2/R2_Stair_v2\" && sed -i '51d' Tasks/Stair_Task.c)"
+    ],
+    "additionalDirectories": [
+      "d:\\TEST_Project\\R2_v2\\R2_Stair_v2\\Tasks"
+    ]
+  }
+}

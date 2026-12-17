@@ -1,0 +1,41 @@
+{
+  "configurations": [
+    {
+      "name": "windows-clang-x64",
+      "compileCommands": "${workspaceFolder}/build/R2_Stair_v2/compile_commands.json",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "\"D:\\Tests\\111\\Buzzer\\FUN\\fun.h\"",
+        "\"D:\\Tests\\111\\Buzzer\\Core\\Inc\""
+      ],
+      "defines": [
+        "USE_HAL_DRIVER",
+        "STM32F407xx",
+        "__CC_ARM"
+      ],
+      "browse": {
+        "path": [
+          "${workspaceFolder}/../Core",
+          "${workspaceFolder}/../Drivers",
+          "${workspaceFolder}/../Middlewares",
+          "${workspaceFolder}/../BSP",
+          "${workspaceFolder}/../Tasks",
+          "${workspaceFolder}/../Functions",
+          "${workspaceFolder}/../Connectivity",
+          "${workspaceFolder}/../OLED",
+          "${workspaceFolder}/../PID",
+          "${workspaceFolder}/../Flash",
+          "${workspaceFolder}/.cmsis",
+          "${workspaceFolder}/RTE",
+          "C:/Keil_ARM/ARM/ARMCC/include"
+        ],
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "compilerPath": "C:/Keil_ARM/ARM/ARMCC/bin/armcc.exe",
+      "cStandard": "c99",
+      "intelliSenseMode": "windows-clang-x64",
+      "cppStandard": "${default}"
+    }
+  ],
+  "version": 4
+}
